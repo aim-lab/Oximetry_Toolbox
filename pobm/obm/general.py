@@ -50,7 +50,7 @@ class OverallGeneralMeasures:
             * DI: Delta Index.
             * K: Kurtosis.
             * SK: Skew.
-            * MAD: Mean absolute deviation.
+            * MAD: Median absolute deviation, ``median(abs(signal - median(signal)))``.
 
         Example:
         
